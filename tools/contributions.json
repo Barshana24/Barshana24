@@ -1,12 +1,12 @@
 {
  "login": "Barshana24",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "first": "2025-12-28",
- "last": "2027-01-01",
- "total": 242,
- "active_days": 81,
+ "last": "2027-01-02",
+ "total": 316,
+ "active_days": 82,
  "longest_streak": 8,
- "busiest": 28,
+ "busiest": 74,
  "weeks": 53,
  "days": [
   {
@@ -712,14 +712,14 @@
   {
    "date": "2026-04-07",
    "count": 15,
-   "level": 3,
+   "level": 4,
    "row": 2,
    "week": 14
   },
   {
    "date": "2026-04-08",
    "count": 6,
-   "level": 1,
+   "level": 2,
    "row": 3,
    "week": 14
   },
@@ -761,7 +761,7 @@
   {
    "date": "2026-04-14",
    "count": 5,
-   "level": 1,
+   "level": 2,
    "row": 2,
    "week": 15
   },
@@ -1216,7 +1216,7 @@
   {
    "date": "2026-06-18",
    "count": 9,
-   "level": 2,
+   "level": 3,
    "row": 4,
    "week": 24
   },
@@ -1517,7 +1517,7 @@
   {
    "date": "2026-07-31",
    "count": 11,
-   "level": 2,
+   "level": 3,
    "row": 5,
    "week": 30
   },
@@ -1580,21 +1580,21 @@
   {
    "date": "2026-08-09",
    "count": 5,
-   "level": 1,
+   "level": 2,
    "row": 0,
    "week": 32
   },
   {
    "date": "2026-08-10",
    "count": 16,
-   "level": 3,
+   "level": 4,
    "row": 1,
    "week": 32
   },
   {
    "date": "2026-08-11",
    "count": 7,
-   "level": 1,
+   "level": 2,
    "row": 2,
    "week": 32
   },
@@ -1615,7 +1615,7 @@
   {
    "date": "2026-08-14",
    "count": 6,
-   "level": 1,
+   "level": 2,
    "row": 5,
    "week": 32
   },
@@ -1643,14 +1643,14 @@
   {
    "date": "2026-08-18",
    "count": 21,
-   "level": 3,
+   "level": 4,
    "row": 2,
    "week": 33
   },
   {
    "date": "2026-08-19",
    "count": 9,
-   "level": 2,
+   "level": 3,
    "row": 3,
    "week": 33
   },
@@ -2597,6 +2597,13 @@
    "count": 0,
    "level": 0,
    "row": 5,
+   "week": 52
+  },
+  {
+   "date": "2027-01-02",
+   "count": 74,
+   "level": 4,
+   "row": 6,
    "week": 52
   }
  ]
